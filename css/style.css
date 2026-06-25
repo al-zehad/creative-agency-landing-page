@@ -3,31 +3,230 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "Inter", sans-serif;
 }
-h1, h2, h3, h4, h5, h6, p {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
   margin: 0;
   padding: 0;
   line-height: 0.8;
 }
-ul, ol {
+ul,
+ol {
   list-style-type: none;
+}
+a {
+  text-decoration: none;
+}
+.container {
+  width: 1170px;
 }
 /* All common css ends */
 
 /* Header Section Starts */
+#header {
+  padding: 35px 0;
+}
+.nav-link {
+  color: #181818;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0 25px;
+  transition: all 0.3s;
+}
+.nav-link:hover {
+  color: #5956e8;
+}
+.headerBtn {
+  padding: 13px 24px;
+  background: #5956e8;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 500;
+}
 /* Header Section Ends */
 
-/* Header Section Starts */
-/* Header Section Ends */
+/* Hero Section Starts */
+#hero {
+  background: #5956E8;
+  padding: 182px 0;
+}
+#hero h1 {
+  font-size: 65px;
+  font-weight: 700;
+  color: #FFFEFE;
+  line-height: 80px;
+}
+#hero p {
+  font-size: 16px;
+  line-height: 27px;
+  color: #fff;
+  padding: 30px 0;
+}
+.heroBtn {
+  padding: 13px 22px;
+  background: #fff;
+  color: #5956E8;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+.heroBtn:hover {
+  background: #f2eeee;
+  color: #6765e8;
+}
+.heroImg {
+  max-width: 100%;
+}
+/* Hero Section Ends */
 
-/* Header Section Starts */
-/* Header Section Ends */
+/* Service Section Starts */
+#services {
+  padding: 100px 0;
+}
+.sectionTitle {
+  color: #181818;
+  text-align: center;
+  font-size: 40px;
+  font-weight: 700;
+}
+.sectionDesc {
+  max-width: 542px;
+  width: 100%;
+  margin: 0 auto;
+  color: rgba(24, 24, 24, 0.7);
+  text-align: center;
+  font-size: 16px;
+  line-height: 27px;
+  padding-top: 20px;
+  padding-bottom: 50px;
+}
+.serviceCardContainer {
+  justify-content: center;
+}
+.serviceCard {
+  /* width: 380px; */
+  padding: 50px 30px;
+  background: white;
+  border: 0.3px solid #e3e3e3;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  transition: all 0.3s;
+}
+.serviceCard h3 {
+  padding-top: 30px;
+  padding-bottom: 20px;
+  color: #181818;
+  font-size: 25px;
+  font-weight: 700;
+}
+.serviceCard p {
+  /* max-width: 274px; */
+  width: 100%;
+  color: #181818b3;
+  line-height: 27px;
+}
+.icon {
+  width: 71px;
+  height: 71px;
+  background: white;
+  color: #5956e8;
+  border: 0.5px solid #5956e8;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s;
+}
+.serviceCard:hover {
+  box-shadow: 0 4px 4px 0 #00000040;
+}
+.serviceCard:hover .icon {
+    background: #5956e8;
+    color: white;
+}
+/* Service Section Ends */
 
-/* Header Section Starts */
-/* Header Section Ends */
+/* Portfolio Section Starts */
+#portfolio {
+  margin-top: 70px;
+}
+.portfolioCardContainer {
+  justify-content: center;
+  row-gap: 30px;
+}
+.portfolioCard {
+  position: relative;
+}
+.portfolioImg {
+  width: 100%;
+}
+.portfolioDetails {
+  width: 230px;
+  border-radius: 10px;
+  padding: 25px 0;
+  background: transparent;
+  position: absolute;
+  bottom: 19px;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: all 0.3s;
+}
+.portfolioDetails h3 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 27px;
+  color: transparent;
+  text-align: center;
+  transition: all 0.3s;
+}
+.portfolioDetailsLink {
+  width: 119px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  visibility: hidden;
+  transition: all 0.3s;
+}
+.portfolioDetailsLink a {
+  color: white;
+  font-size: 16px;
+  line-height: 27px;
+}
+.portfolioCard:hover {
+  .portfolioDetails {
+    background: #5956e8;
+  }
+  .portfolioDetails h3 {
+    color: white;
+  }
+  .portfolioDetailsLink {
+    visibility: visible;
+  }
+}
+/* Portfolio Section Ends */
 
-/* Header Section Starts */
-/* Header Section Ends */
+/* Team Member Section Starts */
+#teamMember {
+  padding-top: 100px;
+  padding-bottom: 140px;
+}
+.memberCardContainer {
+  row-gap: 30px;
+}
+.memberCard {
+  display: flex;
+  justify-content: center;
+}
+/* Team Member Section Ends */
 
 /* Header Section Starts */
 /* Header Section Ends */
