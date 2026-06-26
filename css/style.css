@@ -49,6 +49,10 @@ a {
   border-radius: 10px;
   font-size: 18px;
   font-weight: 500;
+  transition: all 0.3s;
+}
+.headerBtn:hover {
+  background: #4d4bd4;
 }
 /* Header Section Ends */
 
@@ -228,11 +232,158 @@ a {
 }
 /* Team Member Section Ends */
 
-/* Header Section Starts */
-/* Header Section Ends */
+/* Customer Experience Section Starts */
+#customerExp .sectionTitle {
+  max-width: 603px;
+}
+#customerExp .sectionTitle, #customerExp .sectionDesc {
+  text-align: left;
+  margin: 20px 0 0 0;
+}
+.customerReviewCardContainer {
+  display: flex;
+  justify-content: center;
+}
+.customerReviewCard {
+  padding: 48px 0 47px 48px;
+  width: 370px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 20px 0 #00000023;
+  position: relative;
+  transition: all 0.3s;
+}
+.customerReviewCard:hover {
+  background: #fafafa;
+  box-shadow: 0 0 15px #00000023;
+}
+.rating {
+  margin-top: 30px;
+  gap: 7px;
+}
+.rating i {
+  color: #FBBF25;
+}
+.reviewDesc {
+  width: 274px;
+  margin-top: 20px;
+  color: #181818b3;
+  line-height: 27px;
+}
+.customerReviewCard h3 {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 27px;
+}
+.reviewCardRole {
+  color: #5D5D5D;
+}
+.quotationMark {
+  position: absolute;
+  right: 31px;
+  bottom: 24px;
+}
+/* Customer Experience Section Ends */
 
-/* Header Section Starts */
-/* Header Section Ends */
+/* Latest News Section Starts */
+#latestNews {
+  margin-top: 142px;
+}
+.newsCardContainer {
+  justify-content: center;
+}
+.newsCard {
+  width: 370px;
+  padding: 17px 19px;
+  background: white;
+  border: 0.5px solid #E3E3E3;
+  border-radius: 10px;
+  transition: all 0.3s;
+}
+.newsCard:hover {
+  transform: translateY(-15px);
+}
+.newsCardImg img{
+  width: 100%;
+}
+.userInfo {
+  display: flex;
+  gap: 10px;
+}
+.uploadDate {
+  display: flex;
+  gap: 10px;
+}
+.userInfoAndUploadDate {
+  margin-top: 19px;
+  display: flex;
+  gap: 30px;
+}
+.newsCard h3 {
+  width: 271px;
+  color: #181818;
+  padding-top: 10px;
+  padding-bottom: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 25px;
+}
+.newsCard p {
+  width: 300px;
+  color: #5D5D5D;
+  font-size: 16px;
+  line-height: 27px;
+}
+.learnMore {
+  margin-top: 10px;
+}
+.learnMore a {
+  font-weight: 600;
+}
+/* Latest News Section Ends */
 
-/* Header Section Starts */
-/* Header Section Ends */
+/* Footer Section Starts */
+#footer {
+  margin-top: 100px;
+  padding: 100px 0;
+  background: #5956e81a;
+}
+.footerLeft p {
+  width: 300px;
+  margin-top: 15px;
+  margin-bottom: 20px;
+  color: #5D5D5D;
+  line-height: 27px;
+}
+.socialLinks {
+  display: flex;
+  gap: 15px;
+}
+.socialLogo {
+  background: white;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.fa-facebook-f {
+  color: #337FFF;
+}
+.fa-twitter {
+  color: #33CCFF;
+}
+.footerLinksContainer h4 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+.footerLink {
+  margin-top: 15px;
+}
+.footerLink a {
+  color: #5D5D5D;
+}
+/* Footer Section Ends */
