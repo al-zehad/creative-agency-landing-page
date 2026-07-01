@@ -1,0 +1,365 @@
+/* Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 575.98px) {
+  /* Header Section Starts */
+  .navbar-toggler {
+    border: none;
+  }
+  .fa-bars {
+    color: #5956e8;
+    font-size: 40px;
+  }
+  .navbar-collapse {
+    margin-top: 20px;
+  }
+  .navbar-nav {
+    background: #5956e8;
+    text-align: center;
+    border-radius: 5px;
+  }
+  .nav-link {
+    color: #fff;
+  }
+  .nav-link:hover {
+    color: #e9e7e7;
+  }
+  .headerBtn {
+    display: block;
+    text-align: center;
+  }
+  /* Header Section Ends */
+
+  /* Hero Section Starts */
+  #hero {
+    background: #5956e8;
+    padding: 50px 0;
+    text-align: center;
+  }
+  #hero h1 {
+    font-size: 50px;
+    font-weight: 700;
+    color: #fffefe;
+    line-height: 60px;
+    text-align: center;
+  }
+  .heroImg {
+    margin-top: 50px;
+  }
+  /* Hero Section Ends */
+
+  /* Services Section Starts */
+  #services {
+    padding: 50px 0;
+  }
+  /* Services Section Ends */
+
+  /* Portfolio Section Starts */
+  #portfolio {
+    margin-top: 20px;
+  }
+  /* Portfolio Section Ends */
+
+  /* Team Member Section Starts */
+  #teamMember {
+    padding-top: 60px;
+    padding-bottom: 70px;
+  }
+  #teamMember h2 {
+    line-height: 50px;
+  }
+  /* Team Member Section Ends */
+
+  /* Customer Experience Section Starts */
+  #customerExp .sectionTitle {
+    text-align: center;
+    line-height: 50px;
+    margin: 0 auto;
+  }
+  #customerExp .sectionDesc {
+    margin: 0 auto;
+    text-align: center;
+  }
+  .customerReviewCardContainer .col-lg-4 {
+    display: flex;
+    justify-content: center;
+  }
+  /* Customer Experience Section Ends */
+
+  /* Latest News Section Starts */
+  #latestNews {
+    margin-top: 90px;
+  }
+  .newsCardContainer .col-lg-4 {
+    display: flex;
+    justify-content: center;
+  }
+  /* Latest News Section Ends */
+
+  /* Footer Section Starts */
+  #footer {
+    margin-top: 60px;
+    padding: 60px 0 20px;
+    background: #5956e81a;
+    text-align: center;
+  }
+  #footer p {
+    margin: 0 auto;
+    padding: 20px 0;
+  }
+  .socialLinks {
+    display: flex;
+    justify-content: center;
+  }
+  .footerLinksContainer {
+    margin-top: 40px;
+  }
+  #footer .row {
+    justify-content: center;
+  }
+  /* Footer Section Ends */
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  /* Header Section Starts */
+  .navbar-toggler {
+    border: none;
+  }
+  .fa-bars {
+    color: #5956e8;
+    font-size: 40px;
+  }
+  .navbar-collapse {
+    margin-top: 20px;
+  }
+  .navbar-nav {
+    background: #5956e8;
+    text-align: center;
+    border-radius: 5px;
+  }
+  .nav-link {
+    color: #fff;
+  }
+  .nav-link:hover {
+    color: #e9e7e7;
+  }
+  .headerBtn {
+    display: block;
+    text-align: center;
+  }
+  /* Header Section Ends */
+  /* Hero Section Starts */
+  #hero {
+    background: #5956e8;
+    padding: 50px 0;
+    text-align: center;
+  }
+  #hero h1 {
+    font-size: 50px;
+    font-weight: 700;
+    color: #fffefe;
+    line-height: 60px;
+    text-align: center;
+  }
+  .heroImg {
+    margin-top: 50px;
+  }
+  /* Hero Section Ends */
+
+  /* Services Section Starts */
+  #services {
+    padding: 50px 0;
+  }
+  /* Services Section Ends */
+
+  /* Portfolio Section Starts */
+  #portfolio {
+    margin-top: 20px;
+  }
+  /* Portfolio Section Ends */
+
+  /* Team Member Section Starts */
+  #teamMember {
+    padding-top: 60px;
+    padding-bottom: 70px;
+  }
+  #teamMember h2 {
+    line-height: 50px;
+  }
+  /* Team Member Section Ends */
+
+  /* Customer Experience Section Starts */
+  #customerExp .sectionTitle {
+    text-align: center;
+    line-height: 50px;
+    margin: 0 auto;
+  }
+  #customerExp .sectionDesc {
+    margin: 0 auto;
+    text-align: center;
+  }
+  .customerReviewCardContainer .col-lg-4 {
+    display: flex;
+    justify-content: center;
+  }
+  /* Customer Experience Section Ends */
+
+  /* Latest News Section Starts */
+  #latestNews {
+    margin-top: 90px;
+  }
+  .newsCardContainer .col-lg-4 {
+    display: flex;
+    justify-content: center;
+  }
+  /* Latest News Section Ends */
+
+  /* Footer Section Starts */
+  #footer {
+    margin-top: 60px;
+    padding: 60px 0 20px;
+    background: #5956e81a;
+    text-align: center;
+  }
+  #footer p {
+    margin: 0 auto;
+    padding: 20px 0;
+  }
+  .socialLinks {
+    display: flex;
+    justify-content: center;
+  }
+  .footerLinksContainer {
+    margin-top: 40px;
+  }
+  #footer .row {
+    justify-content: center;
+  }
+  /* Footer Section Ends */
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  /* Header Section Starts */
+  .navbar-toggler {
+    border: none;
+  }
+  .fa-bars {
+    color: #5956e8;
+    font-size: 40px;
+  }
+  .navbar-collapse {
+    margin-top: 20px;
+  }
+  .navbar-nav {
+    background: #5956e8;
+    text-align: center;
+    border-radius: 5px;
+  }
+  .nav-link {
+    color: #fff;
+  }
+  .nav-link:hover {
+    color: #e9e7e7;
+  }
+  .headerBtn {
+    display: block;
+    text-align: center;
+  }
+  /* Header Section Ends */
+  /* Hero Section Starts */
+  #hero {
+    background: #5956e8;
+    padding: 50px 0;
+    text-align: center;
+  }
+  #hero h1 {
+    font-size: 50px;
+    font-weight: 700;
+    color: #fffefe;
+    line-height: 60px;
+    text-align: center;
+  }
+  .heroImg {
+    margin-top: 50px;
+  }
+  /* Hero Section Ends */
+
+  /* Services Section Starts */
+  #services {
+    padding: 50px 0;
+  }
+  /* Services Section Ends */
+
+  /* Portfolio Section Starts */
+  #portfolio {
+    margin-top: 20px;
+  }
+  /* Portfolio Section Ends */
+
+  /* Team Member Section Starts */
+  #teamMember {
+    padding-top: 60px;
+    padding-bottom: 70px;
+  }
+  #teamMember h2 {
+    line-height: 50px;
+  }
+  /* Team Member Section Ends */
+
+  /* Customer Experience Section Starts */
+  #customerExp .sectionTitle {
+    text-align: center;
+    line-height: 50px;
+    margin: 0 auto;
+  }
+  #customerExp .sectionDesc {
+    margin: 0 auto;
+    text-align: center;
+  }
+  .customerReviewCardContainer .col-lg-4 {
+    display: flex;
+    justify-content: center;
+  }
+  /* Customer Experience Section Ends */
+
+  /* Latest News Section Starts */
+  #latestNews {
+    margin-top: 90px;
+  }
+  .newsCardContainer .col-lg-4 {
+    display: flex;
+    justify-content: center;
+  }
+  /* Latest News Section Ends */
+
+  /* Footer Section Starts */
+  #footer {
+    margin-top: 60px;
+    padding: 60px 0 20px;
+    background: #5956e81a;
+    text-align: center;
+  }
+  #footer p {
+    margin: 0 auto;
+    padding: 20px 0;
+  }
+  .socialLinks {
+    display: flex;
+    justify-content: center;
+  }
+  .footerLinksContainer {
+    margin-top: 40px;
+  }
+  #footer .row {
+    justify-content: center;
+  }
+  /* Footer Section Ends */
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+}
+
+/* Extra large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+}

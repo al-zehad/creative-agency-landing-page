@@ -23,9 +23,6 @@ ol {
 a {
   text-decoration: none;
 }
-.container {
-  width: 1170px;
-}
 /* All common css ends */
 
 /* Header Section Starts */
@@ -85,9 +82,6 @@ a {
 .heroBtn:hover {
   background: #f2eeee;
   color: #6765e8;
-}
-.heroImg {
-  max-width: 100%;
 }
 /* Hero Section Ends */
 
@@ -173,7 +167,7 @@ a {
   width: 100%;
 }
 .portfolioDetails {
-  width: 230px;
+  width: 80%;
   border-radius: 10px;
   padding: 25px 0;
   background: transparent;
@@ -198,6 +192,8 @@ a {
   justify-content: space-between;
   align-items: center;
   visibility: hidden;
+  display: flex;
+  justify-content: center;
   transition: all 0.3s;
 }
 .portfolioDetailsLink a {
@@ -235,6 +231,7 @@ a {
 /* Customer Experience Section Starts */
 #customerExp .sectionTitle {
   max-width: 603px;
+  line-height: 60px;
 }
 #customerExp .sectionTitle, #customerExp .sectionDesc {
   text-align: left;
@@ -242,13 +239,12 @@ a {
 }
 .customerReviewCardContainer {
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
 }
 .customerReviewCard {
-  padding: 48px 0 47px 48px;
-  width: 370px;
+  padding: 48px 30px;
   background: white;
-  border-radius: 10px;
+  border-radius: 5px;
   box-shadow: 0 0 20px 0 #00000023;
   position: relative;
   transition: all 0.3s;
@@ -265,7 +261,7 @@ a {
   color: #FBBF25;
 }
 .reviewDesc {
-  width: 274px;
+  max-width: 274px;
   margin-top: 20px;
   color: #181818b3;
   line-height: 27px;
@@ -291,10 +287,11 @@ a {
   margin-top: 142px;
 }
 .newsCardContainer {
-  justify-content: center;
+  display: flex;
+  justify-content: space-between;
 }
 .newsCard {
-  width: 370px;
+  max-width: 370px;
   padding: 17px 19px;
   background: white;
   border: 0.5px solid #E3E3E3;
@@ -321,7 +318,7 @@ a {
   gap: 30px;
 }
 .newsCard h3 {
-  width: 271px;
+  max-width: 271px;
   color: #181818;
   padding-top: 10px;
   padding-bottom: 15px;
@@ -330,7 +327,7 @@ a {
   line-height: 25px;
 }
 .newsCard p {
-  width: 300px;
+  max-width: 300px;
   color: #5D5D5D;
   font-size: 16px;
   line-height: 27px;
